@@ -1,7 +1,7 @@
 
 ## 🎓 About Me
 
-I'm a Computer Science student at Simon Fraser University with a passion for System Design, Distributed Systems/Parallel Programming, full-stack development, and solving real-world problems.
+I like System Design, Distributed Systems/Parallel Programming, full-stack development, and solving real-world problems.
 
 
 Currently I'm interested in learning more about: <a href="https://en.wikipedia.org/wiki/Distributed_computing"> Distributed Computing</a>!
